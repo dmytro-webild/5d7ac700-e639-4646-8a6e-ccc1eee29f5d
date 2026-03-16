@@ -169,7 +169,6 @@ export default function LandingPage() {
           tag="Learn & Grow"
           tagIcon={BookOpen}
           tagAnimation="slide-up"
-          textboxLayout="default"
           useInvertedBackground={false}
           mediaAnimation="slide-up"
           mediaPosition="right"
