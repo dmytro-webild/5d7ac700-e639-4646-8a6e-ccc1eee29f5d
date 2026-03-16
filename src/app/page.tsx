@@ -28,7 +28,7 @@ export default function LandingPage() {
     >
       <div id="nav" data-section="nav">
         <NavbarLayoutFloatingOverlay
-          brandName="Student Association"
+          brandName="Prix Strategis"
           navItems={[
             { name: "Team", id: "team" },
             { name: "Winners", id: "winners" },
@@ -38,21 +38,21 @@ export default function LandingPage() {
             { name: "Apply", id: "apply" }
           ]}
           button={{
-            text: "Get Started",            href: "#apply"
+            text: "Découvrir ",            href: "#apply"
           }}
         />
       </div>
 
       <div id="hero" data-section="hero">
         <HeroSplit
-          title="Empower Your Entrepreneurial Journey"
-          description="Join our vibrant student association dedicated to fostering innovation, supporting startup founders, and creating meaningful business opportunities. Together, we transform ideas into impact."
+          title="Plus qu'un Prix, une Aventure! "
+          description="Récompensant chaque année depuis 1993 la meilleure start-up suisse. La cérémonie de clôture de la 32e édition a eu lieu le 1er mai 2025 !"
           background={{ variant: "radial-gradient" }}
           tag="Student Association"
           tagIcon={Sparkles}
           tagAnimation="slide-up"
           buttons={[
-            { text: "Explore Opportunities", href: "#course" },
+            { text: "Rediffusion du Prix Strategis 2025", href: "#course" },
             { text: "Apply Now", href: "#apply" }
           ]}
           buttonAnimation="blur-reveal"
@@ -66,9 +66,9 @@ export default function LandingPage() {
 
       <div id="team" data-section="team">
         <TeamCardSix
-          title="Meet Our Leadership Team"
-          description="Dedicated individuals driving innovation and supporting the entrepreneurial community with passion and expertise."
-          tag="Our Team"
+          title="Rencontrez le Jury du Prix"
+          description="Chaque année, un jury composé d’experts dans des domaines variés et de personnalités influentes du monde économique romand se joint aux organisateurs du concours pour évaluer les entreprises participantes du Prix Strategis. "
+          tag=""
           tagIcon={Users}
           tagAnimation="slide-up"
           textboxLayout="default"
@@ -77,7 +77,7 @@ export default function LandingPage() {
           gridVariant="three-columns-all-equal-width"
           members={[
             {
-              id: "member-1",              name: "Alex Johnson",              role: "President & Founder",              imageSrc: "http://img.b2bpic.net/free-photo/closeup-handsome-middle-aged-business-leader_1262-4822.jpg",              imageAlt: "Alex Johnson, President"
+              id: "member-1",              name: "Alex Johnson",              role: "President & Founder",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B2dpCFBG3wShpEvvd6GX4SwhI4/uploaded-1773694120226-fsfvbx9t.jpg",              imageAlt: "Alex Johnson, President"
             },
             {
               id: "member-2",              name: "Sarah Chen",              role: "Vice President",              imageSrc: "http://img.b2bpic.net/free-photo/horizontal-portrait-beautiful-fashionable-teenage-girl-with-fair-hair_176532-8114.jpg",              imageAlt: "Sarah Chen, Vice President"
