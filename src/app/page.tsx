@@ -77,16 +77,16 @@ export default function LandingPage() {
           gridVariant="three-columns-all-equal-width"
           members={[
             {
-              id: "member-1",              name: "Alex Johnson",              role: "President & Founder",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B2dpCFBG3wShpEvvd6GX4SwhI4/uploaded-1773694120226-fsfvbx9t.jpg",              imageAlt: "Alex Johnson, President"
+              id: "member-1",              name: "Edouard Lambelet ",              role: "President of the Jury, Tech Entrepreneur",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B2dpCFBG3wShpEvvd6GX4SwhI4/uploaded-1773694120226-fsfvbx9t.jpg",              imageAlt: "Alex Johnson, President"
             },
             {
-              id: "member-2",              name: "Sarah Chen",              role: "Vice President",              imageSrc: "http://img.b2bpic.net/free-photo/horizontal-portrait-beautiful-fashionable-teenage-girl-with-fair-hair_176532-8114.jpg",              imageAlt: "Sarah Chen, Vice President"
+              id: "member-2",              name: "Sarah Chen",              role: "Vice President",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B2dpCFBG3wShpEvvd6GX4SwhI4/uploaded-1773694352461-u8xmtpn0.jpg",              imageAlt: "Sarah Chen, Vice President"
             },
             {
-              id: "member-3",              name: "Marcus Rodriguez",              role: "Events Coordinator",              imageSrc: "http://img.b2bpic.net/free-photo/close-up-smiley-woman-therapy_23-2148928886.jpg",              imageAlt: "Marcus Rodriguez, Events Coordinator"
+              id: "member-3",              name: "Marcus Rodriguez",              role: "Events Coordinator",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B2dpCFBG3wShpEvvd6GX4SwhI4/uploaded-1773694364306-leoneaku.png",              imageAlt: "Marcus Rodriguez, Events Coordinator"
             },
             {
-              id: "member-4",              name: "Emma Williams",              role: "Course Director",              imageSrc: "http://img.b2bpic.net/free-photo/attractive-blond-business-woman-white-shirt-grey-background_613910-11739.jpg",              imageAlt: "Emma Williams, Course Director"
+              id: "member-4",              name: "Emma Williams",              role: "Course Director",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B2dpCFBG3wShpEvvd6GX4SwhI4/uploaded-1773694368342-mcgurmzq.jpg",              imageAlt: "Emma Williams, Course Director"
             }
           ]}
         />
